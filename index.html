@@ -147,7 +147,7 @@ const CONFIG = {
       visible: true,
       documents: [
         { abbr: "OM-A", name: "Operations Manual Part A", file: "BVA OM-A.pdf", visible: true },
-        { abbr: "OM-B", name: "Operations Manual Part B", file: "BVA OM-B.pdf", visible: true }
+        { abbr: "OM-B", name: "Operations Manual Part B", file: "BVA OM-B.pdf", visible: false }
       ]
     },
     {
@@ -155,9 +155,9 @@ const CONFIG = {
       visible: true,
       filePattern: "{abbr} Briefing.pdf",
       documents: [
-        { abbr: "LBWN", name: "Varna Airport",  visible: true },
-        { abbr: "LBBG", name: "Burgas Airport", visible: true },
-        { abbr: "LBSF", name: "Sofia Airport",  visible: true }
+        { abbr: "LBWN", name: "Varna Airport",  visible: false },
+        { abbr: "LBBG", name: "Burgas Airport", visible: false },
+        { abbr: "LBSF", name: "Sofia Airport",  visible: false }
         // { abbr: "EDDM", name: "Munich Airport", visible: true },
       ]
     }
